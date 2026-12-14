@@ -1,0 +1,16 @@
+.git
+.gitignore
+.vercel
+.env
+.env.*
+!.env.example
+node_modules
+dist
+Siddhi Eshop
+.github
+*.zip
+ecommerce-sigma-smoky-94.vercel.app
+fonts.googleapis.com
+fonts.gstatic.com
+Siddhi Kabel Corporation Pvt Ltd _ Industrial Electrical & Cable Solutions.html
+Siddhi Kabel Corporation Pvt Ltd _ Industrial Electrical & Cable Solutions_files

@@ -1,2 +1,21 @@
+# Dependencies & build output
+node_modules/
+dist/
 .vercel
-.env*
+
+# Environment / confidential files
+.env
+.env.*
+!.env.example
+
+# Local archives & downloaded reference snapshots
+*.zip
+ecommerce-sigma-smoky-94.vercel.app/
+fonts.googleapis.com/
+fonts.gstatic.com/
+Siddhi Kabel Corporation Pvt Ltd _ Industrial Electrical & Cable Solutions.html
+Siddhi Kabel Corporation Pvt Ltd _ Industrial Electrical & Cable Solutions_files/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
